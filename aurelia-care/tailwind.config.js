@@ -1,0 +1,2 @@
+/** @type {import('tailwindcss').Config} */
+export default { content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'], theme: { extend: { colors: { cream: '#FAF8F5', white: '#FFFFFF', border: '#EAE5DF', sage: '#5F7A61', blush: '#D98A7C', charcoal: '#2C2C2C', slate: '#6E6D6A', paleSage: '#EEF2EB', paleBlush: '#F8EDEA' }, fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'], serif: ['Lora', 'serif'] }, boxShadow: { soft: '0 12px 35px rgba(54,47,39,.06)' } } }, plugins: [] };
